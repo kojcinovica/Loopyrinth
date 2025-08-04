@@ -1,0 +1,4 @@
+repository "Lavirint2/Lavirint2@6872714882485@cloud"
+  path "/"
+    br "/main"
+    co "/main"
